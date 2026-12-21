@@ -124,7 +124,8 @@ cub3d/
 
 ## 👤 Author
 
-* **GitHub:** [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
-* **42 Intra:** `your_intra_login`
+* **GitHub:** [@blackcat018](https://github.com/blackcat018)
+* **GitHub:** [@chaimaeZGH](https://github.com/chaimaeZGH)
+* **42 Intra:** `moel-idr` **and** `czghoumi`
 
 *Made with 🎮 at 42.*
