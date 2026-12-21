@@ -122,7 +122,7 @@ cub3d/
 
 ---
 
-## 👤 Author
+## 👤 Authors
 
 * **GitHub:** [@blackcat018](https://github.com/blackcat018)
 * **GitHub:** [@chaimaeZGH](https://github.com/chaimaeZGH)
